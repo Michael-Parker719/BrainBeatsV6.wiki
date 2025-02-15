@@ -20,7 +20,7 @@ The Arduino Uno R3 is connected to the web app using the ArduinoDeviceHandler.ts
 `buffer_size:int`
 > the amount of numbers to take before sending the `buffer` to EEGProcessor. Note: A higher number means a slower FFT runtime. <br>
 
-`eegProcessor:EEGProcessor`
+`eegProcessor:EEGProcessor()`
 > Processes the EEG data received from the `buffer`. Returns an array of post FFT numbers. Explained further in LINK <br>
 
 ## Functions
