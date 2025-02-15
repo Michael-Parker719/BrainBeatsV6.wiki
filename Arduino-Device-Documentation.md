@@ -33,6 +33,6 @@ The Arduino Uno R3 is connected to the web app using the ArduinoDeviceHandler.ts
 `DataStream5Waves listen()`
 > listens to the serial port associated to the Arduino device via the Serial Port Library. `filter` is set to the Uno R3 vendor ID and the port baudRate is set to an estimated maximum for the arduino (9600). <br>
 
-`void disconnect`
+`void disconnect()`
 > closes the port for the arduino device and stops all listening activity. <br>
 
