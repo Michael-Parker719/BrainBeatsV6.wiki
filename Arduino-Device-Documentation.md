@@ -11,16 +11,16 @@ Web Serial Port Library: https://github.com/WICG/serial <br>
 The Arduino Uno R3 is connected to the web app using the ArduinoDeviceHandler.tsx module. The following section will explain the functions and properties within. <br>
 
 ## Properties
-`hex_file_path`
+`hex_file_path:string`
 > the hex file path on the site. EX: `/HEXFILENAME.ino.hex` This hex file is obtained by EXPLANATION. <br>
 
-`buffer`
+`buffer:number[]`
 > the buffer for the EEGProcessor. Size of `buffer_size`. <br>
 
-`buffer_size`
+`buffer_size:int`
 > the amount of numbers to take before sending the `buffer` to EEGProcessor. Note: A higher number means a slower FFT runtime. <br>
 
-`eegProcessor`
+`eegProcessor:EEGProcessor`
 > Processes the EEG data received from the `buffer`. Returns an array of post FFT numbers. Explained further in LINK <br>
 
 ## Functions
