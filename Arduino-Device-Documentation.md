@@ -4,13 +4,13 @@ ALEX TYPE STUFF HERE
 
 ***
 
-## Code Explanation
-### Libraries
+## Libraries
 Arduino Uploader Library: https://github.com/dbuezas/arduino-web-uploader <br>
 Web Serial Port Library: https://github.com/WICG/serial <br>
 
 The Arduino Uno R3 is connected to the web app using the ArduinoDeviceHandler.tsx module. The following section will explain the functions and properties within. <br>
-### Properties
+
+## Properties
 `hex_file_path`
 > the hex file path on the site. EX: `/HEXFILENAME.ino.hex` This hex file is obtained by EXPLANATION. <br>
 
@@ -23,7 +23,7 @@ The Arduino Uno R3 is connected to the web app using the ArduinoDeviceHandler.ts
 `eegProcessor`
 > Processes the EEG data received from the `buffer`. Returns an array of post FFT numbers. Explained further in LINK <br>
 
-### Functions
+## Functions
 `void setHexFilePath(file: string)`
 > set the path of the hex file to be uploaded to the device <br>
 
