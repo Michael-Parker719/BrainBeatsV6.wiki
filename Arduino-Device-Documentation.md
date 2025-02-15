@@ -12,7 +12,7 @@ The Arduino Uno R3 is connected to the web app using the ArduinoDeviceHandler.ts
 
 ## Properties
 `hex_file_path:string`
-> the hex file path on the site. EX: `/HEXFILENAME.ino.hex` This hex file is obtained by EXPLANATION. <br>
+> the hex file path on the site. EX: `/HEXFILENAME.ino.hex`. It MUST be defined before calling `uploadToArduino`. This hex file is obtained by EXPLANATION. <br>
 
 `buffer:number[]`
 > the buffer for the EEGProcessor. Size of `buffer_size`. <br>
