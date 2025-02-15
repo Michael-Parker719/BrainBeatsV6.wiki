@@ -28,4 +28,11 @@ The Arduino Uno R3 is connected to the web app using the ArduinoDeviceHandler.ts
 > set the path of the hex file to be uploaded to the device <br>
 
 `bool uploadToArduino()`
-``
+> upload a hex file to the Arduino Board. Has some optional parameters from the Arduino Uploader Library (Libraries section). `OnProgress` simply returns a percentage done for debugging purposes. <br>
+
+`DataStream5Waves listen()`
+> listens to the serial port associated to the Arduino device via the Serial Port Library. `filter` is set to the Uno R3 vendor ID and the port baudRate is set to an estimated maximum for the arduino (9600). <br>
+
+`void disconnect`
+> closes the port for the arduino device and stops all listening activity. <br>
+
