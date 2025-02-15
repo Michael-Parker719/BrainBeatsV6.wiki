@@ -1,6 +1,6 @@
 # Arduino Device
 ## Explanation of Device/Build Documentation
-ALEX TYPE STUFF HERE
+MICHAEL TYPE STUFF HERE
 
 ***
 
