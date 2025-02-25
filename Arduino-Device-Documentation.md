@@ -1,4 +1,7 @@
 # Arduino Device
+## Current Issues
+EEG device has some noise that needs to be cleaned from the signal. <br>
+
 ## Explanation of Device/Build Documentation
 MICHAEL TYPE STUFF HERE
 
