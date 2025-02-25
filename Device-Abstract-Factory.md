@@ -7,7 +7,7 @@ These objects are how the data gets from the associated device to the web app an
 ## Stream Properties
 
 ## Stream Methods
-'void constructor(settings: MusicSettings, debugOptionObject: TDebugOptionsObject, handler: any, enhancer: any)' <br>
+`void constructor(settings: MusicSettings, debugOptionObject: TDebugOptionsObject, handler: any, enhancer: any)` <br>
 
 'bool initializeConnection()' <br>
 
