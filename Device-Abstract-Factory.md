@@ -9,10 +9,10 @@ These objects are how the data gets from the associated device to the web app an
 ## Stream Methods
 `void constructor(settings: MusicSettings, debugOptionObject: TDebugOptionsObject, handler: any, enhancer: any)` <br>
 
-'bool initializeConnection()' <br>
+`bool initializeConnection()` <br>
 
-'void recordInputStream()' <br>
+`void recordInputStream()` <br>
 
-'midi stopDevice()' <br>
+`midi stopDevice()` <br>
 
-'??? convertToBase64(file: Uint8Array)' <br>
+`??? convertToBase64(file: Uint8Array)` <br>
