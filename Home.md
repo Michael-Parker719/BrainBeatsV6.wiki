@@ -3,7 +3,7 @@
 ## This is only documentation for everything V6 knows.
 ## Relevant Links
 Version 5 Final Design Document: https://drive.google.com/file/d/179eXbG-qhTRxF8jwjZu_4KNagocPT9nK/view <br>
-[Version 5 Final Design Document](https://drive.google.com/file/d/179eXbG-qhTRxF8jwjZu_4KNagocPT9nK/view)
+[Version 5 Final Design Document](https://drive.google.com/file/d/179eXbG-qhTRxF8jwjZu_4KNagocPT9nK/view) <br>
 Version 6 Final Design Document: LINK HERE <br>
 
 ## Documentation Format
