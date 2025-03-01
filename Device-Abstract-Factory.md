@@ -8,10 +8,13 @@ These objects are how the data gets from the associated device to the web app an
 
 ## Stream Methods
 `void constructor(settings: MusicSettings, debugOptionObject: TDebugOptionsObject, handler: any, enhancer: any)` <br>
+The stream constructor method, used by the recording page to create and use a data stream.
 
 `bool initializeConnection()` <br>
+Connects the device to the web app. Usually involves some permissions.
 
 `void recordInputStream()` <br>
+Actively starts recording the input from the device and turning it into midi using the `handler` and `enhancer` parameters. 
 
 `midi stopDevice()` <br>
 
