@@ -23,7 +23,7 @@ I found it easiest to start by cutting the two labeled traces. To do this, take 
 Next step is to connect the chip with the Arduino using the breadboard
 ![circuit_image](https://github.com/user-attachments/assets/d560b33f-bc8f-4581-8908-80a56a5f2d97)
  <br>
-This image shows the full circuit using the arduino. 
+This image shows the full circuit using the arduino. The Arduino is plugged into your computer through the USB port.
 The 3 piece electrode lead is then plugged into the auxiliary port of the heart monitor chip and the OpenBCI snap electrodes are placed on the end of the leads. Super glue small pieces of Velcro to the back of each of the electrodes so it can be placed onto the Velcro strap and tightly wrapped around the head.
 
 
