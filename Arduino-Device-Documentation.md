@@ -37,6 +37,8 @@ The current design for this device accepts 2 channels of input and one ground. T
 Highlighted below are these node locations:
 ![1020SystemArduinoEEG](https://github.com/user-attachments/assets/438619ac-72fd-411d-ac02-666290748a08)
 
+More instructions on building this device can be found [here](https://www.instructables.com/Mind-Control-3-EEG-Monitor/)
+
 
 ***
 
