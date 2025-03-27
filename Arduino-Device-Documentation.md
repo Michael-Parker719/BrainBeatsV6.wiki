@@ -30,7 +30,12 @@ Next step is to connect the chip with the Arduino using the breadboard
 This image shows the full circuit using the arduino. The Arduino is plugged into your computer through the USB port.
 The 3 piece electrode lead is then plugged into the auxiliary port of the heart monitor chip and the OpenBCI snap electrodes are placed on the end of the leads. Super glue small pieces of Velcro to the back of each of the electrodes so it can be placed onto the Velcro strap and tightly wrapped around the head.
 
-
+The current design for this device accepts 2 channels of input and one ground. The universal ground (black electrode) must  be placed on FPZ. The other two reference electrodes can be placed on any of these recommended pairs
+- FP1 and FP2 (Frontal Lobe)
+- T3 and T4 (Temporal Lobe)
+- O1 and O2(Occipital Lobe)
+Highlighted below are these node locations:
+![1020SystemArduinoEEG](https://github.com/user-attachments/assets/438619ac-72fd-411d-ac02-666290748a08)
 
 
 ***
