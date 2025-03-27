@@ -2,8 +2,23 @@
 ## Current Issues
 EEG device has some noise that needs to be cleaned from the signal. <br>
 
-## Explanation of Device/Build Documentation
-MICHAEL TYPE STUFF HERE
+## Building the EEG Device
+To build the V6 Arduino Uno EEG device you will need the following:
+- Arduino Uno R3
+- AD8232 Heart Monitor Chip
+- 3 Piece Electrode Lead
+- One set of OpenBCI Snap Electrode Caps
+- A 3 piece electronics header
+- A very small piece of wire
+- A small breadboard
+- Soldering Iron
+- Razor blade
+
+The following image shows the modifications you will need to make to the heart monitor chip.
+![image](https://github.com/user-attachments/assets/db1a372b-2b2d-45a7-af5f-1234c5bd24f6)
+I found it easiest to start by cutting the two labeled traces. To do this, take your razor blade to the traces on the front side of the chip and carefully dig at the trace to break the connection. You can test that you did this properly by following the traces and using a multimeter to check for continuity where they should connect. The next step is to short the two labeled places to be shorted. Be careful not to let any solder spread to other connections and make unwanted shorts. Next, take the small piece of wire and solder it to each labeled point as shown with the yellow line. The last step for this is to solder the 3 piece electronics header to the GND, 3.3V, and Output ports to be placed on the breadboard.
+
+
 
 ***
 
@@ -15,7 +30,7 @@ The Arduino Uno R3 is connected to the web app using the ArduinoDeviceHandler.ts
 
 ## Properties
 `hex_file_path:string`
-> the hex file path on the site. EX: `/HEXFILENAME.ino.hex`. It MUST be defined before calling `uploadToArduino`. This hex file is obtained by EXPLANATION. <br>
+> the hex file path on the site. EX: `/HEXFILENAME.ino.hex`. It MUST be defined before calling `uploadToArduino`. This hex file must be placed in the public folder on in the codebase. This hex file is obtained on the Arduino IDE. Open your code you would like to upload to the arduino and go to Sketch->Export Compiled Binary. This will create a folder called build. You will now go to build->arduino.avr.uno->YOUR_FILE_NAME.ino.hex. Copy that file into the public folder of the code base and remove the .ino tag and only keep the .hex tag.<br>
 
 `buffer:number[]`
 > the buffer for the EEGProcessor. Size of `buffer_size`. <br>
