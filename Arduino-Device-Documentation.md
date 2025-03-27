@@ -21,7 +21,8 @@ The following image shows the modifications you will need to make to the heart m
 I found it easiest to start by cutting the two labeled traces. To do this, take your razor blade to the traces on the front side of the chip and carefully dig at the trace to break the connection. You can test that you did this properly by following the traces and using a multimeter to check for continuity where they should connect. The next step is to short the two labeled places to be shorted. Be careful not to let any solder spread to other connections and make unwanted shorts. Next, take the small piece of wire and solder it to each labeled point as shown with the yellow line. The last step for this is to solder the 3 piece electronics header to the GND, 3.3V, and Output ports to be placed on the breadboard.
 
 Next step is to connect the chip with the Arduino using the breadboard
-![image](https://github.com/user-attachments/assets/446080f6-c93b-4067-bbe2-36af94e2edf7) <br>
+![circuit_image](https://github.com/user-attachments/assets/d560b33f-bc8f-4581-8908-80a56a5f2d97)
+ <br>
 This image shows the full circuit using the arduino. 
 The 3 piece electrode lead is then plugged into the auxiliary port of the heart monitor chip and the OpenBCI snap electrodes are placed on the end of the leads. Super glue small pieces of Velcro to the back of each of the electrodes so it can be placed onto the Velcro strap and tightly wrapped around the head.
 
