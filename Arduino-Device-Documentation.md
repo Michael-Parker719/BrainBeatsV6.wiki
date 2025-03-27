@@ -20,8 +20,8 @@ The following image shows the modifications you will need to make to the heart m
 ![image](https://github.com/user-attachments/assets/db1a372b-2b2d-45a7-af5f-1234c5bd24f6) <br>
 I found it easiest to start by cutting the two labeled traces. To do this, take your razor blade to the traces on the front side of the chip and carefully dig at the trace to break the connection. You can test that you did this properly by following the traces and using a multimeter to check for continuity where they should connect. The next step is to short the two labeled places to be shorted. Be careful not to let any solder spread to other connections and make unwanted shorts. Next, take the small piece of wire and solder it to each labeled point as shown with the yellow line. The last step for this is to solder the 3 piece electronics header to the GND, 3.3V, and Output ports to be placed on the breadboard. Below is an image of the finished modifications. <br>
 ![IMG_8691 (2)](https://github.com/user-attachments/assets/45a68d9c-bd38-4ddb-a321-75499145ef7c)
+![IMG_8692](https://github.com/user-attachments/assets/408dc0ab-e37a-4903-8d83-105032c7238d)
 
-![IMG_8692](https://github.com/user-attachments/assets/94e19407-4598-48c3-8e0c-0fea098e0fac)
 
 
 Next step is to connect the chip with the Arduino using the breadboard
