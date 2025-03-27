@@ -19,7 +19,8 @@ To build the V6 Arduino Uno EEG device you will need the following:
 The following image shows the modifications you will need to make to the heart monitor chip.
 ![image](https://github.com/user-attachments/assets/db1a372b-2b2d-45a7-af5f-1234c5bd24f6) <br>
 I found it easiest to start by cutting the two labeled traces. To do this, take your razor blade to the traces on the front side of the chip and carefully dig at the trace to break the connection. You can test that you did this properly by following the traces and using a multimeter to check for continuity where they should connect. The next step is to short the two labeled places to be shorted. Be careful not to let any solder spread to other connections and make unwanted shorts. Next, take the small piece of wire and solder it to each labeled point as shown with the yellow line. The last step for this is to solder the 3 piece electronics header to the GND, 3.3V, and Output ports to be placed on the breadboard. Below is an image of the finished modifications.
-![IMG_8691](https://github.com/user-attachments/assets/c2213669-85d3-4bf7-9cc6-176467e1e3c0)
+![IMG_8691](https://github.com/user-attachments/assets/fcaabba3-5138-458f-a75c-cae399fec9c3)
+
 ![IMG_8692](https://github.com/user-attachments/assets/94e19407-4598-48c3-8e0c-0fea098e0fac)
 
 
